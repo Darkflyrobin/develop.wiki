@@ -6,6 +6,6 @@ Welcome to the develop wiki!
 * Make python default: https://jingyan.baidu.com/article/7082dc1cd8139ee40a89bdb5.html
 
 # wechat
-* 图解微信公众号后台服务开发（nodejs版: https://cloud.tencent.com/developer/article/1008812
+* 图解微信公众号后台服务开发(nodejs版): https://cloud.tencent.com/developer/article/1008812
 * https://github.com/jxtech/wechatpy
 * https://www.cnblogs.com/txw1958/

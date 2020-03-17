@@ -7,5 +7,6 @@ Welcome to the develop wiki!
 
 # wechat
 * 图解微信公众号后台服务开发(nodejs版): https://cloud.tencent.com/developer/article/1008812
+* co-wechat开发: https://github.com/node-webot/co-wechat
 * https://github.com/jxtech/wechatpy
 * https://www.cnblogs.com/txw1958/

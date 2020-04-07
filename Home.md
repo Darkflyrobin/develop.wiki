@@ -1,4 +1,7 @@
 Welcome to the develop wiki!
+# mysql
+* 兼容表情符号: https://blog.csdn.net/weixin_39961053/article/details/81155247
+
 # nodejs
 * TBD
 

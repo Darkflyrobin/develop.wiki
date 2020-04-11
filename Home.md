@@ -1,6 +1,7 @@
 Welcome to the develop wiki!
 # mysql
 * 兼容表情符号: https://blog.csdn.net/weixin_39961053/article/details/81155247
+* 5.7升级8.0: https://blog.csdn.net/chiheyi1036/article/details/100722383
 
 # nodejs
 * TBD

@@ -4,7 +4,7 @@ Welcome to the develop wiki!
 * 5.7升级8.0: https://blog.csdn.net/chiheyi1036/article/details/100722383
 
 # nodejs
-* TBD
+* JShaman - JS混淆、加密、保护：http://www.jshaman.com/
 
 # python
 * Make python default: https://jingyan.baidu.com/article/7082dc1cd8139ee40a89bdb5.html
